@@ -31,7 +31,7 @@ will be able to select individual or multiple images from the file explorer if t
 
 ## Database schema
 
-Our database can can be found [here](../RJI-Image-Classifier/Sprint1/PhotoDatabaseRJI.sql).
+Our database can can be found [here](../RJI-Image-Classifier/blob/master/Sprint1/PhotoDatabaseRJI.sqlSprint1/PhotoDatabaseRJI.sql).
 
 The ERD for our database is shown below:
 ![ERD Image](../Sprint1/Sprint1ERD.jpg)
