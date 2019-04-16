@@ -34,7 +34,7 @@ will be able to select individual or multiple images from the file explorer if t
 Our database can can be found [here](../blob/master/Sprint1/PhotoDatabaseRJI.sql).
 
 The ERD for our database is shown below:
-![ERD Image](../Sprint1/Sprint1ERD.jpg)
+![ERD Image](../blob/master/Sprint1/Sprint1ERD.jpg)
 
 ## Design Documents
 
