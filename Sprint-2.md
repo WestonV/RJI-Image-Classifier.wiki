@@ -1,4 +1,3 @@
-# Sprint 2
 # Group 17
 
 ## General Design
@@ -23,6 +22,8 @@ Here is our db
 
 ### Full working prototype
 Full working prototype can be found here
+   list files added or changed
+
 
 ### Unit Tests
 1) First unit test examines file upload type and rejects or accepts based on type
