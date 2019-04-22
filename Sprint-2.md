@@ -21,8 +21,8 @@ Again, our mock-up is our [deployment environment](http://ec2-54-165-106-189.com
 Here is our db
 
 ### Full working prototype
-Full working prototype can be found here
-   list files added or changed
+Full working prototype can be found here.  
+-list files added or changed
 
 
 ### Unit Tests
