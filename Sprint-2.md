@@ -4,7 +4,7 @@
 
 ### Deployment Environment and Demo
 Our deployment environment can be found [here](http://ec2-54-165-106-189.compute-1.amazonaws.com/).  
-Our and [here is our demo](http://ec2-54-165-106-189.compute-1.amazonaws.com/gallary/demo.php) of 100 photos with their score.
+Our and [here is our demo](http://ec2-54-165-106-189.compute-1.amazonaws.com/gallery/demo.php) of 100 photos with their score.
 
 ### Revised ERD
 We have modified our ERD to fit current implementation. It can be viewed below:
