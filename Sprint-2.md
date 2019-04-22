@@ -26,7 +26,9 @@ Full working prototype can be found here.
 
 
 ### Unit Tests
-1) First unit test examines file upload type and rejects or accepts based on type
-2) Another unit test will be upload size. We need to find the best practice when it comes to handling size on our server, even if it is just a demo server.
+1) First unit test examines file upload type and rejects or accepts based on type.  
+ --- we already check for image types and returns an error message if it isn't the correct type.
+2) Another unit test will be upload size. We need to find the best practice when it comes to handling size on our server, even if it is just a demo server.  
+--- this is something we are currently working on figuring out
 3) Downloading scored images
 
