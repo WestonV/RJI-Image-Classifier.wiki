@@ -21,7 +21,7 @@ Again, our mock-up is our [deployment environment](http://ec2-54-165-106-189.com
 Here is [our db creation and schema](../blob/master/Sprint2/sprint2.sql).
 
 ### Full working prototype
-Full working prototype can be found here.  
+Full working prototype can be found [here](../blob/master/html).  
 + Added upload.php to facilitate uploading photos to the server.
 + Added a gallery directory which contains code for displaying the photos, including...
 + Added uploads.php to display all images the user uploaded to the server
