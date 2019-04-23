@@ -1,16 +1,28 @@
 # Group 17
 
-## General Design
-
-### Deployment Environment and Demo
+## Deployment Environment and Demo
 Our deployment environment can be found [here](http://ec2-54-165-106-189.compute-1.amazonaws.com/).  
 Our and [here is our demo](http://ec2-54-165-106-189.compute-1.amazonaws.com/gallery/demo.php) of 100 photos with their score.
+
+## General Design
+
+### Functional Requirements Clarification
+We were never able to meet with Ed McCain from RJI, so we will still have to wait before we can clarify further implementation specifics. However, we do strongly believe that our current implementation aligns with what Ed had described for us to do when we did meet with him some time ago.
 
 ### Revised ERD
 We have modified our ERD to fit current implementation. It can be viewed below: ![Sprint 2 ERD](https://github.com/WestonV/RJI-Image-Classifier/blob/master/Sprint2/Sprint2ERDrevised.jpg)
 
 ### Design Docs
-Our design docs have not changed that much, however we have had some newer and more streamlined design ideas.
+As far as design documentation goes, we have not had that much change since Sprint 1. 
+1) Upload Use Case
+   - The upload use case hasn't changed. We've made a lot of progress in this regard, and have almost finished it. As we detail below, we are currently stuck on getting the ranking algorithm to run on the photos once they've been uploaded, but we think we have found a solution to this. Our solution is to run an executable command using php. The executable command will run a shell script that runs the algorithm on the image directory. We believe this is the correct solution and will be working on its implementation immediately.
+   - What we still need a solution to is handling the scores from the algorithm's output. We think we have two possible solutions.
+     1) The first solution is to have the algorithm write directly to our DB and input the scores that way. This will require us to modify a python file inside the algorithm.
+     2) The second way would be to have the executable command print to a JSON file, which we then parse and display the scores that way.
+2) Download Use Case
+   - The only thing that's changed about our download use case is that we want to give the user an option to download exactly what photos they want. Whether it's photos that scored in a range of X<Y<Z or simply photos with scores > X. This will be done using php/html/js. However, this is also a future implementation idea that is not of high priority.
+3) User Interaction Use Case
+   - We've kept everything the same except we have decided not to implement the function that allows people to edit or alter scores of a photo. We think that allowing them to alter scores of a photo defeats the purpose of this system. Our goal is to help them sort through 1,000s of photos. The score ultimately doesn't determine if a user will like that photo or not, it is just there as a tool to guide them. 
 
 ### Mock-Up Design
 Again, our mock-up is our [deployment environment](http://ec2-54-165-106-189.compute-1.amazonaws.com/).
