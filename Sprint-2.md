@@ -34,7 +34,7 @@ Full working prototype can be found [here](../blob/master/html).
  --- we already check for image types and returns an error message if it isn't the correct type.
 2) Another unit test will be upload size. We need to find the best practice when it comes to handling size on our server, even if it is just a demo server.  
 --- this is something we are currently working on figuring out
-3) Downloading scored images
+3) After downloading scored images, we want to make sure the downloaded folder stays in the prearranged makeup. Furthermore, we want to make sure the limits we set on their download options are in place. For example, if they want to download only photos that are X score and above. 
 
 ### Technical Issues
 1) We were unable to get the ranking algorithm running on uploaded files at this time due to trouble getting PHP to execute the script. Once we can solve this issue, we have the work in place to record the score and display the images just as they are in the demo. We tried using the PHP functions shell_exec and exec, but they were not playing nice with the docker script that runs the ranking algorithm. During office hours, we learned from another group that they were able to get PHP working with the script and were able to alter the script to input data directly into the database, so we would like to replicate this success on our end. 
