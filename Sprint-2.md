@@ -7,7 +7,7 @@ Our deployment environment can be found [here](http://ec2-54-165-106-189.compute
 Our and [here is our demo](http://ec2-54-165-106-189.compute-1.amazonaws.com/gallery/demo.php) of 100 photos with their score.
 
 ### Revised ERD
-We have modified our ERD to fit current implementation. It can be viewed below:
+We have modified our ERD to fit current implementation. It can be viewed below: ![Sprint 2 ERD](../blob/master/Sprint2/Sprint2ERDrevised.jpg)
 
 ### Design Docs
 Our design docs have not changed that much, however we have had some newer and more streamlined design ideas.
@@ -18,7 +18,7 @@ Again, our mock-up is our [deployment environment](http://ec2-54-165-106-189.com
 ## Coding
 
 ### DB creation and schema
-Here is our db
+Here is [our db creation and schema](../blob/master/Sprint2/sprint2.sql)
 
 ### Full working prototype
 Full working prototype can be found here.  
